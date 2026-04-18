@@ -1,0 +1,10 @@
+{
+  "name": "钢铁战线",
+  "short_name": "钢铁战线",
+  "description": "二战风格战术卡牌试玩版，支持浏览器直接打开体验。",
+  "start_url": "./?screen=home",
+  "display": "standalone",
+  "background_color": "#171813",
+  "theme_color": "#171813",
+  "lang": "zh-CN"
+}
